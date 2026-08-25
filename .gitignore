@@ -1,0 +1,5 @@
+*.o
+gold
+test_quilt_vm
+__pycache__/
+*.pyc
